@@ -93,8 +93,6 @@ orchestrator layer. Details: [What it does](docs/what-it-does.md) · [What gets 
 
 ## Known limitations
 
-- The `templates/runtime/` kit named in the docs and in `skills/framework-builder/SKILL.md` is **not in this repository**, so runtime-framework installs have no kit to copy until it is added.
-- `.claude-plugin/plugin.json` still has placeholder author details.
 - The marketplace command needs this repository's path or URL filled in.
 
 ## Documentation
