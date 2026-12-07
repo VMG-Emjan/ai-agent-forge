@@ -13,6 +13,7 @@ installed with approval gates, audited by an independent verifier.
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat-square)](.claude-plugin/marketplace.json)
 [![Agents](https://img.shields.io/badge/agents-4-24292f?style=flat-square)](agents)
 [![Commands](https://img.shields.io/badge/commands-3-24292f?style=flat-square)](commands)
+[![License](https://img.shields.io/badge/license-all%20rights%20reserved-555?style=flat-square)](LICENSE)
 [![Producer ≠ verifier](https://img.shields.io/badge/producer%20%E2%89%A0%20verifier-enforced-f4c430?style=flat-square)](docs/design-guarantees.md)
 
 <a href="#get-started"><img alt="Get started" src="https://img.shields.io/badge/Get%20started-4493F8?style=for-the-badge" height="40"></a> <a href="docs/usage.md"><img alt="Usage" src="https://img.shields.io/badge/Usage-24292f?style=for-the-badge" height="40"></a> <a href="docs/design-guarantees.md"><img alt="Design guarantees" src="https://img.shields.io/badge/Design%20guarantees-24292f?style=for-the-badge" height="40"></a>
@@ -106,4 +107,4 @@ orchestrator layer. Details: [What it does](docs/what-it-does.md) · [What gets 
 | [What gets installed](docs/what-gets-installed.md) | Subagent or runtime framework |
 | [Design guarantees](docs/design-guarantees.md) | Evidence-first, least privilege, approval gates |
 | [Repository layout](docs/repository-layout.md) | Folders |
-| [License](docs/license.md) | Commercial |
+| [License](docs/license.md) | Proprietary, all rights reserved ([LICENSE](LICENSE)) |
